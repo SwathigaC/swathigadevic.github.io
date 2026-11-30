@@ -4,24 +4,24 @@
 <meta charset="UTF-8">
 <meta name="copyright" content="© 2026 Swathiga Devi Chandrasekaran. All Rights Reserved.">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Swathiga Devi Chandrasekaran · Aerospace Engineer</title>
+<title>Swathiga Devi Chandrasekaran · Astrobiology Researcher &amp; PhD Applicant</title>
 <style>
   :root {
     --bg: #ffffff;
     --bg2: #f0f4ff;
     --card: #ffffff;
     --card2: #e8eeff;
-    --cyan: #0099cc;
-    --purple: #6b46c1;
-    --gold: #d97706;
-    --text: #1e293b;
-    --muted: #64748b;
-    --border: rgba(0,153,204,0.2);
-    --glow: 0 0 20px rgba(0,153,204,0.15);
+    --cyan: #0a7a9e;
+    --purple: #5a3a9e;
+    --gold: #b86a00;
+    --text: #1a2535;
+    --muted: #5a6a7e;
+    --border: rgba(10,122,158,0.2);
+    --glow: 0 0 20px rgba(10,122,158,0.15);
   }
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
-  body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; line-height: 1.7; overflow-x: hidden; }
+  body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; line-height: 1.7; overflow-x: hidden; text-align: justify; }
   ::-webkit-scrollbar { width: 6px; }
   ::-webkit-scrollbar-track { background: #f0f4ff; }
   ::-webkit-scrollbar-thumb { background: var(--cyan); border-radius: 3px; }
@@ -47,9 +47,9 @@
   }
   .hero-bg {
     position: absolute; inset: 0;
-    background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(0,153,204,0.12) 0%, transparent 70%),
-                radial-gradient(ellipse 60% 40% at 80% 80%, rgba(107,70,193,0.08) 0%, transparent 70%),
-                radial-gradient(ellipse 40% 30% at 20% 50%, rgba(217,119,6,0.05) 0%, transparent 70%);
+    background: radial-gradient(ellipse 80% 60% at 50% 0%, rgba(10,122,158,0.1) 0%, transparent 70%),
+                radial-gradient(ellipse 60% 40% at 80% 80%, rgba(90,58,158,0.07) 0%, transparent 70%),
+                radial-gradient(ellipse 40% 30% at 20% 50%, rgba(184,106,0,0.04) 0%, transparent 70%);
   }
   .stars { position: absolute; inset: 0; overflow: hidden; }
   .star {
@@ -58,6 +58,17 @@
   }
   @keyframes twinkle { from { opacity: 0.1; } to { opacity: 0.9; } }
   .hero-content { position: relative; text-align: center; max-width: 900px; }
+  .hero-content * { text-align: center; }
+  .section-header, .section-header * { text-align: center; }
+  nav, nav * { text-align: left; }
+  .stat-item { text-align: center; }
+  .skill-tags { text-align: left; }
+  .tl-points, .tl-points li { text-align: justify; }
+  .pub-title, .pub-authors, .pub-venue { text-align: left; }
+  .lead-desc { text-align: justify; }
+  .proj-desc { text-align: justify; }
+  .cert-name, .cert-issuer { text-align: left; }
+  .award-title, .award-detail { text-align: left; }
   .hero-badge {
     display: inline-block;
     background: rgba(0,212,255,0.1); border: 1px solid var(--border);
@@ -68,7 +79,7 @@
   h1.hero-name {
     font-size: clamp(2.4rem, 6vw, 4.2rem);
     font-weight: 800; line-height: 1.1;
-    background: linear-gradient(135deg, #0f172a 0%, #0099cc 50%, #6b46c1 100%);
+    background: linear-gradient(135deg, #0f172a 0%, #0a7a9e 50%, #5a3a9e 100%);
     -webkit-background-clip: text; -webkit-text-fill-color: transparent;
     background-clip: text; margin-bottom: 1rem;
   }
@@ -121,8 +132,8 @@
   }
   /* ABOUT */
   #about { background: var(--bg2); }
-  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start; }
-  .about-text p { color: var(--text); opacity: 0.88; margin-bottom: 1rem; }
+  .about-grid { display: grid; grid-template-columns: 1fr; gap: 3rem; align-items: start; max-width: 780px; margin: 0 auto; }
+  .about-text p { color: var(--text); opacity: 0.88; margin-bottom: 1rem; text-align: justify; }
   .highlight-tag {
     display: inline-block; background: rgba(0,212,255,0.1); border: 1px solid var(--border);
     color: var(--cyan); font-size: 0.78rem; padding: 0.25rem 0.75rem; border-radius: 20px;
@@ -492,12 +503,11 @@
     <h1 class="hero-name">Swathiga Devi<br>Chandrasekaran</h1>
     <p class="hero-title">M.S. Aerospace Engineering · Virginia Tech · PhD Applicant in Astrobiology &amp; Planetary Science</p>
     <p class="hero-desc">
-      Aerospace engineer with expertise spanning experimental fluid dynamics, materials characterization, geochemistry, and space biology. From cavitation flows and biofilm mechanics to geochemistry of Mars analog samples and NASA open science, bridging engineering and planetary science in pursuit of life beyond Earth.
+Did life find a way beyond Earth? That is the question driving my research. I am an aerospace engineer turned astrobiology researcher, combining geochemistry, spectroscopy, and machine learning to study biosignatures and habitable environments in our solar system. Currently applying for Fall 2027 PhD programs in planetary science and astrobiology.
     </p>
     <div class="hero-btns">
       <a href="https://linkedin.com/in/swathigadevic" class="btn btn-primary" target="_blank">🔗 LinkedIn</a>
       <a href="mailto:swathigadevic@vt.edu" class="btn btn-outline">✉ Email Me</a>
-      <a href="https://drive.google.com/file/d/1VXZgET8J_3ZlyeQrdYHMl20tBBllCL4r/view?usp=sharing" class="btn btn-purple" target="_blank">⭐ NASA Recommendation</a>
     </div>
     <div class="hero-stats">
       <div class="stat-item">
@@ -509,7 +519,7 @@
         <span class="stat-label">MS GPA / 4.0</span>
       </div>
       <div class="stat-item">
-        <span class="stat-num">6+</span>
+        <span class="stat-num">5+</span>
         <span class="stat-label">Research Conferences &amp; Publications</span>
       </div>
       <div class="stat-item">
@@ -522,7 +532,39 @@
       </div>
       <div class="stat-item">
         <span class="stat-num">250+</span>
-        <span class="stat-label">Students Mentored</span>
+        <span class="stat-label">Students Taught &amp; Mentored</span>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- RESEARCH INTERESTS -->
+<section id="research-interests" style="background:var(--bg2);">
+  <div class="container">
+    <div class="section-header fade-in">
+      <div class="section-tag">What Drives Me</div>
+      <h2 class="section-title">Research Interests</h2>
+      <div class="section-line"></div>
+    </div>
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1.2rem;" class="fade-in">
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.5rem;text-align:center;box-shadow:0 2px 12px rgba(0,0,0,0.06);">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">🔍</div>
+        <div style="font-weight:700;color:var(--cyan);margin-bottom:0.5rem;font-size:0.95rem;">Biosignature Detection</div>
+        <div style="font-size:0.82rem;color:var(--muted);line-height:1.6;">How biosignatures form, survive, and can be recognized in planetary materials, from Mars analog rocks to ice grains ejected by ocean worlds.</div>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.5rem;text-align:center;box-shadow:0 2px 12px rgba(0,0,0,0.06);">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">🪨</div>
+        <div style="font-weight:700;color:var(--cyan);margin-bottom:0.5rem;font-size:0.95rem;">Analog Geochemistry</div>
+        <div style="font-size:0.82rem;color:var(--muted);line-height:1.6;">Using Greenland and Atacama Desert samples as planetary analogs to understand organic carbon preservation and mineral indicators of habitability.</div>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.5rem;text-align:center;box-shadow:0 2px 12px rgba(0,0,0,0.06);">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">🌊</div>
+        <div style="font-weight:700;color:var(--cyan);margin-bottom:0.5rem;font-size:0.95rem;">Ocean World Habitability</div>
+        <div style="font-size:0.82rem;color:var(--muted);line-height:1.6;">Subsurface oceans on icy moons including Europa, Enceladus, and the moons of Uranus, and the conditions that could support life within them.</div>
+      </div>
+      <div style="background:var(--card);border:1px solid var(--border);border-radius:12px;padding:1.5rem;text-align:center;box-shadow:0 2px 12px rgba(0,0,0,0.06);">
+        <div style="font-size:2rem;margin-bottom:0.75rem;">🤖</div>
+        <div style="font-weight:700;color:var(--cyan);margin-bottom:0.5rem;font-size:0.95rem;">ML for Planetary Science</div>
+        <div style="font-size:0.82rem;color:var(--muted);line-height:1.6;">Data-driven methods for biosignature detection, predicting organic carbon from geochemical data and applying ML to spectral and imaging datasets.</div>
       </div>
     </div>
   </div>
@@ -538,67 +580,17 @@
     <div class="about-grid">
       <div class="about-text fade-in">
         <p>
-          I graduated top of my department in aeronautical engineering, gold medallist, and I have been chasing harder problems ever since. At Virginia Tech, I led the setup and operation of a cavitation test rig, fabricated surfaces in collaboration with Cornell, ran hundreds of high speed imaging experiments, and utilized machine learning models to understand how wettability drives fluid behavior at its core. That work led to three APS Division of Fluid Dynamics presentations and an extended abstract submitted to CAV 2027.
+          Growing up in India, I ranked among the top 500 students nationwide in India's National Space Science Olympiad. That curiosity about space never left me. I went on to graduate as University Gold Medalist, top among 5,000 students in aeronautical engineering, and kept chasing harder questions from there.
         </p>
         <p>
-          Today I am running three research threads at once: geochemistry of Greenland Mars analog rocks, biofilm growth systems in an aerospace lab, and space life sciences data through NASA GeneLab. The through line is one question I keep coming back to: how does life survive, and where else could it exist?
+          At Virginia Tech, my M.S. research on cavitation taught me how to build experiments from scratch and pull reliable results from complex, noisy data. I designed the full imaging setup, fabricated wettability-varied surfaces in collaboration with Cornell, and analyzed 120+ high-speed imaging datasets using machine learning. That work led to three APS Division of Fluid Dynamics presentations and an extended abstract submitted to CAV 2027.
         </p>
         <p>
-          I bring the precision of an experimentalist and the range of someone who has worked across fluid dynamics, materials science, geochemistry, and space biology. I am now looking for a PhD program to point all of that toward planetary habitability and biosignature detection.
+          Then something shifted. Working with FTIR, XRD, and TGA in the Materials Characterization Lab, I realized these were the same tools planetary scientists use to search for biosignatures. That realization pointed me in a new direction. I started teaching myself astrobiology, reached out to researchers, and eventually joined Dr. Floyd Nichols's group at Virginia Tech's Department of Geosciences, where I now analyze Mars analog samples from Greenland and the Atacama Desert.
         </p>
-        <div style="margin-top:1.5rem;">
-          <span class="highlight-tag">Fluid Dynamics</span>
-          <span class="highlight-tag">CFD / ANSYS Fluent</span>
-          <span class="highlight-tag">Experimental Research</span>
-          <span class="highlight-tag">PIV</span>
-          <span class="highlight-tag">Machine Learning</span>
-          <span class="highlight-tag">XRD</span>
-          <span class="highlight-tag">Geochemistry</span>
-          <span class="highlight-tag">Biofilms</span>
-          <span class="highlight-tag">Optical Microscopy</span>
-          <span class="highlight-tag purple">Astrobiology</span>
-          <span class="highlight-tag purple">Planetary Science</span>
-          <span class="highlight-tag purple">Space Systems</span>
-          <span class="highlight-tag">Materials Characterization</span>
-          <span class="highlight-tag">Python &amp; MATLAB</span>
-        </div>
-      </div>
-      <div class="about-cards fade-in">
-        <div class="about-card">
-          <div class="icon">🔬</div>
-          <div>
-            <h4>Experimental Researcher</h4>
-            <p>Led cavitation experiments with high speed imaging, PIV, and surface characterization (SEM, profilometry, goniometry) across 8 surface conditions. Currently preparing Greenland Mars analog rock samples for mineralogical and geochemical analysis using XRD and optical microscopy.</p>
-          </div>
-        </div>
-        <div class="about-card">
-          <div class="icon">💻</div>
-          <div>
-            <h4>Computational Engineer</h4>
-            <p>Applied CFD (ANSYS Fluent), Navier-Stokes modeling, FEA, and developed ML models to extract insights from experimental flow data.</p>
-          </div>
-        </div>
-        <div class="about-card">
-          <div class="icon">🤖</div>
-          <div>
-            <h4>Machine Learning Enthusiast</h4>
-            <p>I've worked with RAFT optical flow models to analyze cavitation data and completed NASA's AI/ML for Space Biology course. What excites me most right now is using machine learning to find biosignatures, whether that's predicting organic carbon in rocks or image analysis for space life sciences.</p>
-          </div>
-        </div>
-        <div class="about-card">
-          <div class="icon">🚀</div>
-          <div>
-            <h4>Space &amp; Aerospace Explorer</h4>
-            <p>Experience spanning flight test internships at IIT Kanpur, CubeSat debris mitigation at Brahmastra Aerospace, to NASA GeneLab astrobiology analysis.</p>
-          </div>
-        </div>
-        <div class="about-card">
-          <div class="icon">🎓</div>
-          <div>
-            <h4>Educator &amp; Mentor</h4>
-            <p>Mentored 250+ students across aerospace labs, chemistry, and math as GTA and tutor.</p>
-          </div>
-        </div>
+        <p>
+          Science also needs people who make it feel within reach. As the first in my family to pursue aerospace and planetary sciences, I carry that forward by mentoring undergraduate researchers and running outreach sessions on space science. Life finds a way. Dr. Ian Malcolm (from Jurassic Park) believed it, and so do I. The question I am chasing is whether it found a way beyond Earth. I would love to contribute to that effort through my PhD.
+        </p>
       </div>
     </div>
   </div>
@@ -669,14 +661,15 @@
           </div>
           <div class="tl-org">Department of Geosciences · Virginia Tech College of Science · Blacksburg, VA</div>
           <ul class="tl-points">
-            <li>Preparing Greenland Mars-analog samples for mineralogical and organic geochemical analysis, including evaluating drying methods to preserve sensitive mineral phases.</li>
-            <li>Carrying out X-ray diffraction (XRD) to characterize mineral assemblages in the samples.</li>
-            <li>Exploring machine learning approaches to predict organic carbon from geochemical data across Mars-analog and other terrestrial environments.</li>
-            <li>Performing literature review in astrobiology, organic geochemistry, and iron-oxide mineralogy to build expertise in sample preparation and analysis methods.</li>
+            <li>Analyzing 20 Mars analog samples from Greenland and the Atacama Desert by X-ray diffraction (XRD), identifying mineral phases including bassanite, illite, and clay minerals.</li>
+            <li>Running total carbon analysis on 15 samples using wet chemistry and an elemental analyzer. Currently training on gas chromatography-mass spectrometry (GC-MS) for organic compound identification.</li>
+            <li>Processing XRD spectra through baseline removal and peak fitting in HighScore software, matching patterns against reference databases to build a systematic mineral record of each sample.</li>
+            <li>Interested in and learning to develop machine learning approaches to predict organic carbon content from geochemical data across Mars analog and terrestrial environments, with a focus on biosignature detection.</li>
+            <li>Participating in weekly paper discussion sessions on geochemistry, astrobiology, and planetary science literature, building depth in biosignature preservation and analog environments.</li>
           </ul>
           <div class="skills-row">
             <span class="skill-chip purple">XRD</span><span class="skill-chip purple">Geochemistry</span>
-            <span class="skill-chip purple">Machine Learning</span><span class="skill-chip purple">Astrobiology</span>
+            <span class="skill-chip purple">GC-MS</span><span class="skill-chip purple">Machine Learning</span><span class="skill-chip purple">Astrobiology</span>
           </div>
           <a href="https://sites.google.com/vt.edu/vtcoga/people" target="_blank" rel="noopener" class="paper-link">🔗 VT COGA · People</a>
         </div>
@@ -690,10 +683,10 @@
           </div>
           <div class="tl-org">Kevin T. Crofton Department of Aerospace and Ocean Engineering · Virginia Tech · Blacksburg, VA</div>
           <ul class="tl-points">
-            <li>Working to establish diatom biofilm growth in a recirculating channel-flow test loop, investigating the conditions required for consistent growth (medium chemistry, light, gas exchange).</li>
-            <li>Designing a microchannel setup for growing biofilms under controlled flow and observing their development through optical microscopy.</li>
-            <li>Coordinating a cross-team research group; built the team's project-tracking web app in Google Apps Script with automated weekly reporting.</li>
-            <li>Planning analytical characterization methods to quantify biofilm growth and structure.</li>
+            <li>Establishing diatom biofilm growth in a recirculating channel-flow test loop within a $9M ONR MURI project, defining medium chemistry, lighting, and gas exchange conditions needed for consistent, reproducible growth.</li>
+            <li>Built a prototype microchannel setup for growing biofilms under controlled flow conditions, imaging development by optical microscopy.</li>
+            <li>Mentoring 10+ undergraduate researchers on experimental methods and image analysis. One team member secured a GE Aerospace internship and two went on to apply for M.S. programs through this work.</li>
+            <li>Coordinating a cross-team research group and built the team's project-tracking web app in Google Apps Script with automated weekly reporting.</li>
           </ul>
           <div class="skills-row">
             <span class="skill-chip">Biofilms</span><span class="skill-chip">Optical Microscopy</span>
@@ -711,10 +704,8 @@
           </div>
           <div class="tl-org">NASA GeneLab · Remote · Part-time</div>
           <ul class="tl-points">
-            <li>Member of the NASA Open Science Data Repository (OSDR) Analysis Working Groups (AWG), collaborating with an international team of researchers on space life sciences data.</li>
-            <li>Active in the AI/ML, Microbes, and Multi-Omics AWGs.</li>
-            <li>Contributing to an AI/ML image-analysis project on tissue morphology using histology data.</li>
-            <li>Completed the AI/ML for Space Biology course through the OSDR AWG.</li>
+            <li>Contributing to an AI/ML image analysis project on spaceflight rodent tissue morphology using histology data, as part of the NASA Open Science Data Repository (OSDR) Analysis Working Groups in the AI/ML, Microbes, and Multi-Omics groups.</li>
+            <li>Completed NASA's Using AI/ML for Space Biology Research certification through the OSDR program, working with an international team of researchers on space life sciences data.</li>
           </ul>
           <div class="skills-row">
             <span class="skill-chip">Space Biology</span><span class="skill-chip">Image Analysis</span>
@@ -731,11 +722,10 @@
           </div>
           <div class="tl-org">Virginia Tech · Blacksburg, VA · Advisor: Dr. Olivier Coutier-Delgosha</div>
           <ul class="tl-points">
-            <li>Led the experimental setup of a cavitation test rig, analyzing cavitation in fluid flows with high-speed imaging across 8 surface conditions.</li>
-            <li>Designed and 3D-printed advanced test models with varied surface wettability using different surface fabrication techniques(spray coating, chemical etching, and initiated chemical vapor deposition) to investigate cavitating flows.</li>
-            <li>Acquired and analyzed 60+ high-speed flow visualization sequences using MATLAB and Python. Performed multi-technique surface characterization (SEM, profilometry, goniometry).</li>
-            <li>Utilized a RAFT machine learning model to quantify wettability effects on bubble dynamics, revealing that superhydrophilicity mitigates cavitation onset while superhydrophobicity amplifies it.</li>
-            <li>Findings presented at the APS Division of Fluid Dynamics Meeting in both 2024 and 2025. Secured 3rd place among 40 teams at Virginia Tech's Technical Poster Competition.</li>
+            <li>Engineered a full optical and imaging setup (high-speed camera, sensors, optics, and data acquisition), achieving 0.5 mm alignment accuracy and 75% faster rig configuration over 120+ experimental runs while eliminating 3 recurring failure modes.</li>
+            <li>Fabricated 6 wettability-varied surfaces using spray coating, chemical etching, and chemical vapor deposition in collaboration with Cornell University, then characterized each by SEM, profilometry, and goniometry.</li>
+            <li>Analyzed 100+ high-speed imaging datasets in MATLAB and Python using a RAFT-based optical flow model, showing that superhydrophilicity mitigates cavitation onset while superhydrophobicity amplifies it.</li>
+            <li>Findings presented at the APS Division of Fluid Dynamics Meeting in 2024, 2025, and 2026. Secured 3rd place among 40 teams at Virginia Tech's Technical Poster Competition.</li>
           </ul>
           <div class="skills-row">
             <span class="skill-chip">PIV</span><span class="skill-chip">CFD</span>
@@ -762,9 +752,9 @@
           </div>
           <div class="tl-org">Virginia Tech · Blacksburg, VA</div>
           <ul class="tl-points">
-            <li>Guided 65+ students through aerospace lab experiments, including wind tunnel testing, flow visualization, and static beam analysis; provided individualized technical mentoring.</li>
+            <li>Guided 65+ students through aerospace lab experiments including wind tunnel testing, flow visualization, and static beam analysis, providing individualized technical mentoring throughout.</li>
             <li>Led Chemistry lab sessions for more than 70 students, managing experimental procedures, clarifying scientific concepts, and ensuring lab safety.</li>
-            <li>GTA for Aerospace Project Design &amp; Management: mentored 45 students on interpersonal skills and collaborative project development.</li>
+            <li>Served as GTA for Aerospace Project Design and Management, mentoring 45 students on interpersonal skills and collaborative project development.</li>
           </ul>
           <div class="skills-row">
             <span class="skill-chip purple">Teaching</span>
@@ -783,10 +773,9 @@
           </div>
           <div class="tl-org">Virginia Tech · Blacksburg, VA· Lab Research Manager: Dr. Rituraj Borgohain</div>
           <ul class="tl-points">
-            <li>Performed Thermogravimetry (TGA) on surface-treated and composite powder samples to characterize thermal stability and decomposition behavior.</li>
-            <li>Implemented Fourier Transform Infrared (FTIR) spectroscopy on functionalized nanoparticles and colloidal suspensions to identify surface functional groups and chemical bonding environments.</li>
-            <li>Conducted X-ray diffraction (XRD) on advanced composite fillers to determine phase composition, crystallite size, and lattice parameters in collaboration with partner institutions.</li>
-            <li>Independently adapted to new advanced instrumentation techniques outside the primary research area within a single semester.</li>
+            <li>Mastered FTIR, XRD, and TGA independently in a single semester, analyzing 15+ samples at 96% first-pass accuracy. This is the same suite of instruments now central to my geochemistry and biosignature research.</li>
+            <li>Identified functional groups in 8+ colloidal samples by FTIR, resolved phase composition, crystallite size, and lattice parameters of composite fillers by XRD, and characterized thermal stability of 6 powder samples up to 1000 K by TGA.</li>
+            <li>Independently picked up three advanced techniques outside my primary research area in a single semester, demonstrating the ability to quickly become productive on new instrumentation, a skill directly applied in my current geoscience and biosignature research.</li>
           </ul>
           <div class="skills-row">
             <span class="skill-chip">TGA</span><span class="skill-chip">FTIR</span>
@@ -806,8 +795,7 @@
           </div>
           <div class="tl-org">Virginia Tech · Blacksburg, VA</div>
           <ul class="tl-points">
-            <li>Tutored 35+ freshman and sophomore students in Calculus and Linear algebra through one-on-one and group sessions.</li>
-            <li>Enhanced comprehension and confidence in foundational math subjects, strengthening student exam performance and academic success.</li>
+            <li>Tutored 35+ freshman and sophomore students in Calculus and Linear Algebra through one-on-one and group sessions, breaking down abstract concepts into intuition-driven explanations.</li>
           </ul>
           <div class="skills-row">
             <span class="skill-chip purple">Calculus</span>
@@ -848,8 +836,8 @@
           </div>
           <div class="tl-org">Indian Institute of Technology (IIT) Kanpur · India</div>
           <ul class="tl-points">
-            <li>Executed flight experiments in Cessna 206H, Piper Saratoga, and NAL Hansa aircraft to compute design and performance parameters.</li>
-            <li>Calibrated control surfaces using inclinometers and Data Acquisition systems.</li>
+            <li>Conducted in-flight experiments aboard three aircraft types (Cessna 206H, Piper Saratoga, and NAL Hansa), measuring aerodynamic performance parameters including lift, drag, and longitudinal stability across varied flight conditions.</li>
+            <li>Calibrated control surfaces using inclinometers and data acquisition systems, gaining hands-on experience in precision measurement and sensor integration under real flight constraints.</li>
           </ul>
           <div class="skills-row">
             <span class="skill-chip">Flight Testing</span><span class="skill-chip">Data Acquisition</span>
@@ -858,27 +846,6 @@
           <div class="exp-photos">
             <img src="iit-kanpur-flight-lab.jpg" alt="IIT Kanpur Flight Lab" onclick="openExpPhoto(this)" title="Flight Laboratory · IIT Kanpur">
             <img src="kanpur_certificate.png" alt="IIT Kanpur Certificate" onclick="openExpPhoto(this)" title="Flight Engineer Intern Certificate · IIT Kanpur">
-          </div>
-        </div>
-      </div>
-      <div class="tl-item">
-        <div class="tl-dot purple"></div>
-        <div class="tl-card">
-          <div class="tl-header">
-            <div class="tl-role">Engineer Intern</div>
-            <div class="tl-date">Nov 2020 to Dec 2020</div>
-          </div>
-          <div class="tl-org">Brahmastra Aerospace Systems · India</div>
-          <ul class="tl-points">
-            <li>Conducted a literature survey on space debris mitigation methods utilizing 1U CubeSats.</li>
-            <li>Generated the concept of Retractable Dragsails in 1U CubeSats for precise atmospheric reentry, forming the basis of the RE-TRANS project · a passive deorbiting solution for LEO CubeSats.</li>
-          </ul>
-          <div class="skills-row">
-            <span class="skill-chip">Orbital Mechanics</span>
-            <span class="skill-chip">Satellite Systems</span>
-          </div>
-          <div class="exp-photos">
-            <img src="brahmastra.png" alt="Brahmastra Aerospace" onclick="openExpPhoto(this)" title="Brahmastra Aerospace Systems · Internship" data-sub="Brahmastra Aerospace Systems · India">
           </div>
         </div>
       </div>
@@ -896,8 +863,8 @@
     <div class="proj-grid fade-in">
       <div class="proj-card">
         <div class="proj-icon">🧬</div>
-        <div class="proj-title">Yeast Growth Dynamics in Earth and Spaceflight Conditions</div>
-        <div class="proj-date">Aug 2025 to Dec 2025 · Independent</div>
+        <div class="proj-title">Microbial Adaptation Modeling under Variable Gravity (NASA GeneLab data)</div>
+        <div class="proj-date">Aug 2025 to Present · Independent</div>
         <div class="proj-desc">
           Used NASA GeneLab yeast deletion-library datasets to explore gene-level fitness differences under ground vs. microgravity. Developed a gravity-sensitivity metric (Δs), conducted genome-wide analysis, and applied time-series growth modeling for astrobiology insights.
         </div>
@@ -933,7 +900,7 @@
       <div class="proj-card">
         <div class="proj-icon">🛸</div>
         <div class="proj-title">RE-TRANS: Retractable Dragsails in 1U CubeSats for Debris Mitigation</div>
-        <div class="proj-date">Mar 2022 to Jun 2022 · Brahmastra Aerospace</div>
+        <div class="proj-date">Mar 2022 to Jun 2022 · Competition Entry</div>
         <div class="proj-desc">
           Passive deorbiting solution for 1U LEO CubeSats using retractable dragsails to enhance aerodynamic drag and leverage Solar Radiation Pressure. Dragsail deploys at End-of-Life and is retracted pre-burn-up for precision reentry.
         </div>
@@ -985,7 +952,7 @@
       <div class="pub-card">
         <div class="pub-num">02</div>
         <div>
-          <div class="pub-title">Effects of Surface Wettability on Cavitation Inception and Cloud Cavitation</div>
+          <div class="pub-title">Influence of Surface Wettability on Cavitation Inception and Cloud Cavitation Dynamics in a Venturi</div>
           <div class="pub-authors">Chandrasekaran, S. D., Kethanur Balasubramaniam, Suman, S., &amp; Coutier-Delgosha, O.</div>
           <div class="pub-venue">APS Division of Fluid Dynamics Meeting, 2026 <span class="pub-tag">Conference</span></div>
         </div>
@@ -1050,53 +1017,47 @@
     </div>
     <div class="skills-grid fade-in">
       <div class="skill-group">
-        <div class="skill-group-title">⌨️ Programming &amp; Data Science</div>
+        <div class="skill-group-title">🪨 Geochemical Techniques</div>
         <div class="skill-tags">
-          <span class="s-tag">Python</span><span class="s-tag">MATLAB</span>
-          <span class="s-tag">Machine Learning</span><span class="s-tag">RAFT Model</span>
-          <span class="s-tag">Statistical Analysis</span><span class="s-tag">Time-Series Modeling</span>
-          <span class="s-tag">Data Visualization</span><span class="s-tag">Simulink</span><span class="s-tag">Git</span>
+          <span class="s-tag">XRD Peak Fitting (HighScore)</span><span class="s-tag">Carbon &amp; Elemental Analysis</span>
+          <span class="s-tag">GC-MS (training)</span>
         </div>
       </div>
       <div class="skill-group">
-        <div class="skill-group-title">🌊 CFD &amp; Simulation</div>
+        <div class="skill-group-title">🔬 Spectroscopy &amp; Characterization</div>
         <div class="skill-tags">
-          <span class="s-tag">ANSYS Fluent</span><span class="s-tag">STAR-CCM+</span>
-          <span class="s-tag">Navier-Stokes Modeling</span><span class="s-tag">FEA</span>
-          <span class="s-tag">Tecplot</span><span class="s-tag">Aerodynamics</span>
-          <span class="s-tag">Numerical Modeling</span><span class="s-tag">Fluid Dynamics</span>
+          <span class="s-tag">FTIR Spectroscopy</span><span class="s-tag">Thermogravimetry (TGA)</span><span class="s-tag">SEM/EDS</span>
+          <span class="s-tag">Optical Microscopy</span><span class="s-tag">Profilometry</span><span class="s-tag">Goniometry</span>
         </div>
       </div>
       <div class="skill-group">
-        <div class="skill-group-title">🔬 Experimental &amp; Characterization</div>
+        <div class="skill-group-title">🧪 Experimental Methods</div>
         <div class="skill-tags">
-          <span class="s-tag">PIV</span><span class="s-tag">Scanning Electron Microscopy</span><span class="s-tag">Thermogravimetry</span>
-          <span class="s-tag">Fourier Transform Infrared spectroscopy</span><span class="s-tag">X-Ray Diffractometry</span><span class="s-tag">Atomic Force Microscopy</span>
-          <span class="s-tag">Profilometry</span><span class="s-tag">Goniometry</span>
-          <span class="s-tag">High-Speed Imaging</span><span class="s-tag">Flight Testing</span>
-          <span class="s-tag">Wind Tunnel Testing</span>
+          <span class="s-tag">High-Speed Imaging</span><span class="s-tag">Optical System Design</span>
+          <span class="s-tag">PIV</span><span class="s-tag">Data Acquisition</span><span class="s-tag">Sensor Calibration</span>
+          <span class="s-tag">Wind Tunnel Testing</span><span class="s-tag">Flight Testing</span>
+          <span class="s-tag">Experimental Design</span>
         </div>
       </div>
       <div class="skill-group">
-        <div class="skill-group-title">🛠️ Design &amp; Prototyping</div>
+        <div class="skill-group-title">⌨️ Computation &amp; Data</div>
         <div class="skill-tags">
-          <span class="s-tag">SolidWorks</span><span class="s-tag">Fusion 360</span>
-          <span class="s-tag">CATIA V5</span><span class="s-tag">3D Printing</span>
-          <span class="s-tag">Laser Cutting</span><span class="s-tag">UAV Design</span><span class="s-tag">Avionics</span>
+          <span class="s-tag">Python</span><span class="s-tag">MATLAB</span><span class="s-tag">C</span>
+          <span class="s-tag">Machine Learning (RAFT Optical Flow)</span><span class="s-tag">Signal &amp; Image Analysis (ImageJ)</span>
+          <span class="s-tag">Time-Series Modeling</span><span class="s-tag">Statistical Analysis</span>
+          <span class="s-tag">Remote Sensing</span><span class="s-tag">Orbital Mechanics</span>
+          <span class="s-tag">ANSYS Fluent</span><span class="s-tag">STAR-CCM+</span><span class="s-tag">CFD</span>
+          <span class="s-tag">FEA</span><span class="s-tag">Tecplot</span><span class="s-tag">Simulink</span>
+          <span class="s-tag">Git</span><span class="s-tag">LaTeX</span>
         </div>
       </div>
       <div class="skill-group">
-        <div class="skill-group-title">🧪 Systems &amp; Test Engineering</div>
+        <div class="skill-group-title">🛠️ Design &amp; Fabrication</div>
         <div class="skill-tags">
-          <span class="s-tag">Experimental Design</span><span class="s-tag">Test &amp; Evaluation</span>
-          <span class="s-tag">Data Acquisition</span><span class="s-tag">Engineering Validation</span>
-          <span class="s-tag">Orbital Mechanics</span><span class="s-tag">Satellite Systems</span>
-        </div>
-      </div>
-      <div class="skill-group">
-        <div class="skill-group-title">🖼️ Imaging &amp; Other Tools</div>
-        <div class="skill-tags">
-          <span class="s-tag">ImageJ</span><span class="s-tag">Excel</span><span class="s-tag">Technical Writing</span>
+          <span class="s-tag">SolidWorks</span><span class="s-tag">CATIA V5</span><span class="s-tag">Fusion 360</span>
+          <span class="s-tag">3D Printing</span><span class="s-tag">Laser Cutting</span>
+          <span class="s-tag">Spray Coating</span><span class="s-tag">Chemical Etching</span>
+          <span class="s-tag">UAV Design</span><span class="s-tag">Avionics</span>
         </div>
       </div>
     </div>
@@ -1135,19 +1096,19 @@
         <div class="lead-role">Member</div>
         <div class="lead-org">American Physical Society (APS)</div>
         <div class="lead-date">2024 – Present</div>
-        <div class="lead-desc">Active member of the American Physical Society, participating in the Division of Fluid Dynamics. Presented research at APS DFD meetings in 2024, 2025, and 2026.</div>
+        <div class="lead-desc">Presented research at three consecutive APS Division of Fluid Dynamics annual meetings (2024, 2025, 2026), engaging with an international community of researchers and incorporating feedback that directly shaped my experimental methods.</div>
       </div>
       <div class="lead-card">
         <div class="lead-role">Technical Events Lead &amp; Editor</div>
         <div class="lead-org">SQUADRONE UAV Club, REC</div>
         <div class="lead-date">Feb 2022 to Sep 2022</div>
-        <div class="lead-desc">Organized webinars, drone workshops, RC competitions, and paper plane challenges to enhance aerospace engagement and hands-on learning among 100+ students.</div>
+        <div class="lead-desc">Designed and led webinars, drone workshops, RC flight competitions, and paper plane challenges, creating hands-on learning experiences that brought aerospace concepts out of the classroom.</div>
       </div>
       <div class="lead-card">
         <div class="lead-role">Head of Technical Department &amp; Editor-in-Chief</div>
         <div class="lead-org">Enactus REC</div>
         <div class="lead-date">Aug 2020 to Aug 2022</div>
-        <div class="lead-desc">Led 4+ social entrepreneurship projects with a team of 20, organized 5+ events, revamped digital outreach, and edited 3 magazine editions.</div>
+        <div class="lead-desc">Directed a 20-member cross-departmental team on social entrepreneurship projects tied to UN Sustainable Development Goals, including distributing 1,000 COVID-19 supply kits, running awareness camps, and coordinating vaccination drives. Introduced a team-wide self-evaluation system that matched tasks to individual strengths, improving ownership and on-time delivery. As Editor-in-Chief, led a team of 15 to publish 3 magazine editions.</div>
         <a href="https://drive.google.com/drive/folders/1sBP0PBcP82D_BbQ7aJdWhztaNZRfrq0b?usp=sharing" target="_blank" rel="noopener" class="paper-link">📄 View Enactus Magazines</a>
         <div class="lead-photos">
           <img src="enactus-leadership.jpg" alt="Enactus REC" onclick="openExpPhoto(this)" title="Head of Technical Department · Enactus REC" data-sub="Enactus REC · Rajalakshmi Engineering College">
@@ -1159,14 +1120,14 @@
         <div class="lead-role">Student Coordinator &amp; Content Lead</div>
         <div class="lead-org">RECTRIX Newsletter, REC</div>
         <div class="lead-date">Dec 2020 to Jul 2022</div>
-        <div class="lead-desc">Content writer and design lead for the Aeronautical Engineering Department's official newsletter, supporting outreach and departmental communication.</div>
+        <div class="lead-desc">Wrote and designed content for the Aeronautical Engineering Department's official newsletter, communicating research highlights, student achievements, and departmental news to the broader college community.</div>
         <a href="https://drive.google.com/drive/folders/1T4NaYQJG0JSdnVrHsVv8XwhAUXdEROfm?usp=sharing" target="_blank" rel="noopener" class="paper-link">📄 View Aeronautical Newsletters</a>
       </div>
       <div class="lead-card">
         <div class="lead-role">Student Outreach</div>
         <div class="lead-org">SEDS · Students for the Exploration and Development of Space, REC</div>
         <div class="lead-date">Nov 2020 to Feb 2021</div>
-        <div class="lead-desc">Conducted interactive STEM sessions for 30+ students aged 9 to 17 and hosted events to inspire interest in space science and engineering.</div>
+        <div class="lead-desc">Ran interactive STEM sessions for students aged 9 to 17, introducing space science and engineering concepts through hands-on activities to spark early interest in the field.</div>
         <div class="lead-photos">
           <img src="seds.png" alt="SEDS" onclick="openExpPhoto(this)" title="SEDS · Student Outreach" data-sub="Students for the Exploration and Development of Space · REC">
           <img src="seds_quiz.png" alt="SEDS Quiz" onclick="openExpPhoto(this)" title="SEDS · Space Science Quiz Event" data-sub="Students for the Exploration and Development of Space · REC">
@@ -1319,7 +1280,7 @@
     </div>
     <div class="contact-wrapper fade-in">
       <p class="contact-intro">
-        Open to research collaborations, industry roles in aerospace/test engineering, and opportunities at the intersection of engineering and planetary science.
+        Actively applying for Fall 2027 PhD programs in planetary science and astrobiology. Open to research collaborations on Mars analog geochemistry, ocean world habitability, and biosignature detection.
       </p>
       <div class="contact-links">
         <a href="mailto:swathigadevic@vt.edu" class="contact-link">
@@ -1329,10 +1290,6 @@
         <a href="https://linkedin.com/in/swathigadevic" target="_blank" class="contact-link">
           <span class="c-icon">🔗</span>
           <div><div class="c-label">LinkedIn</div><div class="c-val">linkedin.com/in/swathigadevic</div></div>
-        </a>
-        <a href="https://drive.google.com/file/d/1VXZgET8J_3ZlyeQrdYHMl20tBBllCL4r/view?usp=sharing" target="_blank" class="contact-link">
-          <span class="c-icon">⭐</span>
-          <div><div class="c-label">Recommendation Letter</div><div class="c-val">Dr. Ravi, NASA Kennedy Space Center</div></div>
         </a>
         <div class="contact-link" style="cursor:default;">
           <span class="c-icon">📍</span>
